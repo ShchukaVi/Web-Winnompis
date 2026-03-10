@@ -1,0 +1,59 @@
+{
+  "about": "About",
+  "services": "Services",
+  "contact": "Get in touch",
+  "faq": "FAQ",
+  "employment": "Employment",
+  "header_text_description": "We believe that true success is only possible where trust, development, and partnership prevail — this is what we create and maintain every day.",
+  "h1-about": "ABOUT",
+  "card-about-1": "I combine a deep understanding of people and business. My experience in HR, knowledge of psychology, management roles and sales allows me to see the system holistically and work with real challenges faced by companies.",
+  "card-about-2": "My calling is to be a partner for business growth. My interest in entrepreneurship began in childhood and is now backed by years of experience and knowledge. As a certified organisational consultant, I combine HR expertise and organisational psychology to help companies find effective solutions, increase performance, scale faster, and move forward confidently with empowered teams.",
+  "card-about-3": "The mission remains...",
+  "card-about-4": "Values: honesty with oneself and others; respect and partnership in cooperation; openness to dialogue and new solutions; professionalism and responsibility for results; development, support and exchange of knowledge. These values form the basis of cooperation!",
+
+  "duration": "Duration",
+  "cost": "Cost",
+  "button_readMore": "Read more",
+
+  "h1-services": "SERVICES",
+
+  "h1-contact": "GET IN TOUCH",
+
+  "text-contact-us-b": "Contact us ",
+  "text-contact-us": "- together we will find the best solution for the development and scaling of your business.",
+
+  "button_contact": "Contact us",
+  "h1-faq": "FREQUENTLY ASKED QUESTIONS (FAQ)",
+
+  "faq-q1": "Frequently asked questions_question 1",
+  "faq-q1-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio! Obcaecati quasi magni sed alias modi, illum ab placeat sint voluptates natus molestias soluta sunt quam amet dolor.",
+  
+  "faq-q2": "Frequently asked questions_question 2",
+  "faq-q2-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio.",
+  
+  "faq-q3": "Frequently asked questions_question 3",
+  "faq-q3-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+  
+  "faq-q4": "Frequently asked questions_question 4",
+  "faq-q4-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio! Obcaecati quasi magni sed alias modi, illum ab placeat sint voluptates natus molestias soluta sunt quam amet dolor.",
+
+  "h1-employment": "EMPLOYMENT",
+  "text-employment-p1": "Want to join our team?",
+  "text-employment-p2": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+
+  "h1-rewiews": "REWIEWS",
+  "review-user-name1": "Anastasiya",
+  "review-text1": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio! Obcaecati quasi magni sed alias modi",
+  "review-user-name2": "Oleksandr",
+  "review-user-name3": "Sophia",
+
+
+  "h1-partners": "PARTNERS",
+
+  "h6-footer": "Contact information:",
+  "footer-address": "address",
+  "footer-tell": "phone",
+  "footer-email": "email"
+    
+
+}

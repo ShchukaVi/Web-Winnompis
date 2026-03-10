@@ -1,0 +1,25 @@
+{
+    "title_card1": "Development of Profile Documents",
+    "description_card1": "A set of documents that clearly regulates cooperation, defines employee roles and responsibilities, increases work efficiency, and reduces the risk of conflicts.",
+    "duration_card1": "3–6 days",
+    "cost_card1": "UAH 4000",
+    "img_card1": "image_card_example.jpg",
+
+    "title_card2": "Recruiting — Vacancy Closing",
+    "description_card2": "We help businesses quickly fill vacancies and reduce employee turnover. Our work includes a unique approach — we assess not only candidates' professional skills but also their motivation, values, and ability to adapt within the team, supported by our psychological expertise.",
+    "duration_card2": "3–14 days",
+    "cost_card2": "30% of salary",
+    "img_card2": "image_card_example.jpg",
+
+    "title_card3": "Extensive wage monitoring",
+    "description_card3": "Our specialist attends interviews at competitor companies as a 'mystery candidate'. This provides up-to-date information on salaries, bonuses, work schedules, working conditions, and hiring approaches.",
+    "duration_card3": "3–6 days",
+    "cost_card3": "UAH 3000",
+    "img_card3": "image_card_example.jpg",
+
+    "title_card4": "Team Testing with Conclusions...",
+    "description_card4": "Engagement assessment (Gallup Q12), loyalty assessment (eNPS), and determination of motivation types.",
+    "duration_card4": "3–5 days",
+    "cost_card4": "UAH 5000",
+    "img_card4": "image_card_example.jpg"
+}

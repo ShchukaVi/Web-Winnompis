@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Кодировка веб-страницы -->
+    <meta charset="utf-8">
+    <!-- Настройка viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" type="image/png" href="https://icons-for-free.com/download-icon-porsche-1324440215737098820_256.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!-- Подключаем Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+        <a href="" class="navbar-brand text-center">
+            <img src="" width="50" class="d-inline-block align-top"><b>LOGO</b>
+        </a>
+        <button class="navbar-toggler" data-toggle="collapse" data-target="#p_menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="p_menu">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a href="#" data-value="about" class="nav-link">
+                        About
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" data-value="services" class="nav-link">
+                        Services
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" data-value="feedback" class="nav-link">
+                        Get in Touch
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" data-value="faq" class="nav-link">
+                        FAQ
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" data-value="employment" class="nav-link">
+                        Employment
+                    </a>
+                </li>
+                
+            </ul>
+        </div>
+    </nav>
+
+
+    <header class="header">
+        <div class="overlay">
+            <div>
+                <h1 class="text-center">Porsche</h1>
+                <h5 class="text-center">Doktor Ingenieur honoris causa Ferdinand Porsche Aktiengesellschaft</h5>
+            </div>
+        </div>
+    </header>
+
+    <!-- about -->
+
+    <div class="about" id="about">
+        <h1 class="text-center">About</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-3 text-center">
+                    <img src="porsche_logo.png" class="img-fluid">
+                    <br><br>
+                    <h3>PORSCHE</h3>
+                </div>
+                <div class="col-12 col-sm-9">
+                    <p>
+                        <b>Dr.-Ing. h.c. F. Porsche AG</b>, usually shortened to <b>Porsche</b>, is a German automobile manufacturer specializing in high-performance sports cars, SUVs and sedans, headquartered in Stuttgart, Baden-Württemberg, Germany. The company is owned by Volkswagen AG, a controlling stake of which is owned by Porsche Automobil Holding SE. Porsche's current lineup includes the 718 Boxster/Cayman, 911 (992), Panamera, Macan, Cayenne and Taycan.
+                    </p>
+                    <p>
+                        Porsche has a record 19 outright wins at the 24 Hours of Le Mans. Porsche is currently the world's largest race car manufacturer. In 2006, Porsche built 195 race cars for various international motor sports events. In 2007, Porsche was expected to construct no fewer than 275 dedicated race cars (7 RS Spyder LMP2 prototypes, 37 GT2 spec 911 GT3-RSRs, and 231 911 GT3 Cup vehicles).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ 
+
+    <!-- get in touch -->
+
+    <div class="feedback" id="feedback">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-4 text-center">
+                    <h1>Get in Touch</h1>
+                </div>
+                <div class="col-12 col-sm-8">
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg"
+                        placeholder="Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control form-control-lg"
+                        placeholder="example@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control form-control-lg" rows="3" placeholder="Put your feedback here"></textarea>
+                    </div>
+                    <input type="submit" class="btn btn-block btn-lg btn-outline-primary" value="Send">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Подключаем jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    
+    <!-- Подключаем плагин Popper -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    
+    <!-- Подключаем Bootstrap JS -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous" ></script>
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('.header').height($(window).height());
+        })
+
+        $(document).ready(function () {
+            $('.overlay').height($(window).height());
+        })
+
+        $(".navbar a").click(function(){
+            $("body,html").animate({
+                scrollTop:$("#"+$(this).data('value')).offset().top
+            },1000)
+        })
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "about": "Про нас",
+  "services": "Послуги",
+  "contact": "Зв'язатись",
+  "faq": "Питання та відповіді",
+  "employment": "Працевлаштування",
+  "header_text_description": "Ми віримо, що справжній успіх можливий лише там, де панують довіра, розвиток і партнерство - саме це ми створюємо та підтримуємо щодня.",
+  "h1-about": "ПРО НАС",
+  "card-about-1": "Я поєдную глибоке розуміння людей і бізнесу. Мій досвід у HR, знання психології, управлінських ролей і продажів дозволяє мені бачити систему цілісно та працювати з реальними викликами компаній.",
+  "card-about-2": "Моє покликання - бути партнером для бізнесу в зростанні. Інтерес до підприємництва зародився ще в дитинстві й сьогодні підкріплений багаторічним досвідом та знаннями. Як сертифікований організаційний консультант, я поєдную HR-експертизу та організаційну психологію, допомагаючи компаніям знаходити ефективні рішення, підвищувати результативність, швидше масштабуватися та впевнено рухатися вперед з усвідомленими командами.",
+  "card-about-3": "Місія - залишається....",
+  "card-about-4": "Цінності: чесність із собою та з іншими; повага і партнерство у співпраці; відкритість до діалогу й нових рішень; професіоналізм і відповідальність за результат; розвиток, підтримка та обмін знаннями; Саме вони формують основу співпраці!",
+  
+  "duration": "Тривалість",
+  "cost": "Вартість",
+  "button_readMore": "Дізнатись більше",
+
+  "h1-services": "ПОСЛУГИ",
+  "h1-contact": "ЗВ'ЯЗАТИСЬ",
+
+  "text-contact-us-b": "Зв’яжіться з нами ",
+  "text-contact-us": "- разом знайдемо найкраще рішення для розвитку та масштабування вашого бізнесу.",
+
+  "button_contact": "Зв'язатись",
+  "h1-faq": "ЧАСТІ ЗАПИТАННЯ (FAQ)",
+
+
+  "faq-q1": "Часто задавані питання_question 1",
+  "faq-q1-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio! Obcaecati quasi magni sed alias modi, illum ab placeat sint voluptates natus molestias soluta sunt quam amet dolor.",
+  
+  "faq-q2": "Часто задавані питання_question 2",
+  "faq-q2-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio.",
+  
+  "faq-q3": "Часто задавані питання_question 3",
+  "faq-q3-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+  
+  "faq-q4": "Часто задавані питання_question 4",
+  "faq-q4-a": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio! Obcaecati quasi magni sed alias modi, illum ab placeat sint voluptates natus molestias soluta sunt quam amet dolor.",
+
+  "h1-employment": "ПРАЦЕВЛАШТУВАННЯ",
+  "text-employment-p1": "Хочете приєднатися до нашої команди?",
+  "text-employment-p2": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+
+  "h1-rewiews": "ВІДГУКИ",
+  "review-user-name1": "Anastasiya",
+  "review-text1": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla commodi qui distinctio! Obcaecati quasi magni sed alias modi",
+  "review-user-name2": "Oleksandr",
+  "review-user-name3": "Sophia",
+
+  "h1-partners": "ПАРТНЕРИ",
+
+  "h6-footer": "Контактна інформація:",
+  "footer-address": "адреса",
+  "footer-tell": "телефон",
+  "footer-email": "email"
+
+}
